@@ -6,7 +6,7 @@
     "https://raw.githubusercontent.com/po-trottier/paseo-omp-roles/main/assets/role-picker-mobile.png"
   ],
   "requirements": {
-    "paseo": ">=0.13.2"
+    "paseo": ">=0.20.0"
   },
   "build": [["npm", "ci", "--include=dev"]]
 }

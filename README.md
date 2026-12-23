@@ -7,6 +7,8 @@ A Paseo plugin that adds an omp role picker to the composer of each OMP (Oh My P
 
 ## Install
 
+Requires Paseo **0.20.0 or newer** (daemon and app). On Paseo 0.13–0.19 the host already scrolls popover content, so this version's plugin-owned scroll would double-scroll there.
+
 ```sh
 paseo plugin add git:po-trottier/paseo-omp-roles
 ```
